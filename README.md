@@ -31,9 +31,9 @@ This Chrome browser plugin intelligently detects the like status of videos on bi
 
 ## ⚠️ Notes
 
-- 🔒 The plugin only works on the bilibili.com domain, ensuring your browsing safety
-- ⏱️ The plugin will wait 8 seconds after the page loads before executing detection, ensuring all page elements are fully loaded
-- 🛑 If you need to temporarily disable the plugin, you can turn it off in the extension management page
+- 🔒 The plugin only works on `www.bilibili.com` video pages, ensuring your browsing safety
+- ⏱️ By default, the plugin waits 5 seconds after loading (customizable in the popup, or switch to video playback progress trigger)
+- 🛑 You can pause or resume auto-like anytime directly from the popup switch
 
 ## 💡 Usage Tips
 
@@ -81,9 +81,9 @@ Found issues or have suggestions for improvement? Feel free to contact us!
 
 ## ⚠️ 注意事项
 
-- 🔒 插件仅在bilibili.com域名下生效，保障您的浏览安全
-- ⏱️ 插件会在页面加载完成后等待8秒再执行检测，确保页面元素完全加载
-- 🛑 如需临时禁用插件，可在扩展管理页面关闭开关
+- 🔒 插件仅在 `www.bilibili.com` 视频相关页面生效，保障您的浏览安全
+- ⏱️ 默认在页面加载后等待 5 秒执行检测（可在弹窗中自定义停留秒数，或切换为按视频播放进度触发）
+- 🛑 如需临时暂停，可直接在插件弹窗右上角一键开关
 
 ## 👍 使用技巧
 
@@ -131,9 +131,9 @@ Found issues or have suggestions for improvement? Feel free to contact us!
 
 ## ⚠️ 注意事項
 
-- 🔒 プラグインはbilibili.comドメインでのみ動作し、ブラウジングの安全を確保します
-- ⏱️ プラグインはページの読み込み完了後、8秒待ってから検出を実行し、ページ要素が完全に読み込まれることを確認します
-- 🛑 プラグインを一時的に無効にする必要がある場合は、拡張機能管理ページでスイッチをオフにできます
+- 🔒 プラグインは `www.bilibili.com` の動画ページでのみ動作し、ブラウジングの安全を確保します
+- ⏱️ デフォルトではページ読み込み後 5 秒待ってから検出を実行します（ポップアップで待機秒数や再生進捗トリガーに変更可能）
+- 🛑 一時停止したい場合は、ポップアップ右上のスイッチからいつでも切り替えられます
 
 ## 💡 使用のヒント
 
@@ -180,9 +180,9 @@ Found issues or have suggestions for improvement? Feel free to contact us!
 
 ## 주의 사항
 
-- 플러그인은 bilibili.com 도메인에서만 작동하여 브라우징 안전을 보장합니다
-- 플러그인은 페이지 로딩 완료 후 8초를 기다린 후 감지를 실행하여 페이지 요소가 완전히 로드되도록 합니다
-- 플러그인을 일시적으로 비활성화해야 하는 경우, 확장 프로그램 관리 페이지에서 스위치를 끌 수 있습니다
+- 플러그인은 `www.bilibili.com` 동영상 페이지에서만 작동하여 브라우징 안전을 보장합니다
+- 기본값은 페이지 로딩 완료 후 5초 대기이며, 팝업에서 대기 시간 또는 재생 진행률 트리거로 변경할 수 있습니다
+- 팝업 우측 상단 스위치로 언제든지 자동 좋아요를 일시 중지하거나 다시 켤 수 있습니다
 
 ## 사용 팁
 

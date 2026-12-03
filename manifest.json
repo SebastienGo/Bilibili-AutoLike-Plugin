@@ -6,7 +6,7 @@
   "permissions": [
     "tabs",
     "activeTab",
-    "scripting"
+    "storage"
   ],
   "host_permissions": [
     "*://*.bilibili.com/*"
@@ -16,7 +16,7 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*.bilibili.com/*"],
+      "matches": ["*://www.bilibili.com/*"],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
